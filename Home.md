@@ -1,6 +1,6 @@
 # Server API Sheet
 
-**BASE URL : 172.20.10.4:3000/api**
+**BASE URL : 192.249.29.43:3000/api**
 
 - User
   - [회원 조회](회원조회)
