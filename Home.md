@@ -1,1 +1,3 @@
-Welcome to the FishBread wiki!
+**BASE URL = 172.20.10.4:3000/api**
+
+(내부 IP이므로 실시간으로 바뀔 수 있음)
